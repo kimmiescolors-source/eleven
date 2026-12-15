@@ -154,13 +154,19 @@ input[type=email]{flex:1 1 220px;min-height:48px;padding:0 16px;font:16px Lora,s
 <style>
 #author{background:var(--deep);border-top:1px solid var(--line)}
 #author p{max-width:720px;color:var(--soft)}
+.author-grid{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
+.author-photo{width:220px;height:220px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+@media(max-width:640px){.author-grid{grid-template-columns:1fr;justify-items:center;text-align:center}.author-grid .social{justify-content:center}}
 .social{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 footer{padding:28px 0;border-top:1px solid var(--line);color:#8a8478;font-size:14px;background:var(--deep)}
 </style>
-<section id="author"><div class="wrap">
+<section id="author"><div class="wrap author-grid">
+<img class="author-photo" src="author.jpg" alt="Author Kimberly Corbett, smiling, with long dark hair, in front of bookshelves" width="600" height="600" loading="lazy">
+<div>
 <h2>Kimberly Corbett</h2>
-<p>Kimberly Corbett writes dark paranormal fantasy from British Columbia, Canada. ELEVEN is her debut novel and the first book in a planned series. Book Two is underway.</p>
-<div class="social"><a class="btn ghost" href="https://www.tiktok.com/@kimberlycorbettbooks" rel="noopener">TikTok @kimberlycorbettbooks</a></div>
+<p>Kimberly Corbett lives in British Columbia, Canada, with her family. A lifelong reader who grew up on vampire stories and small-town secrets, she writes dark paranormal fantasy where friendship matters as much as fate. ELEVEN is her debut novel and the first book in a planned series. When she isn't writing, she runs her own creative design business.</p>
+<div class="social"><a class="btn ghost" href="https://www.tiktok.com/@kimberlycorbettbooks" rel="noopener">TikTok</a><a class="btn ghost" href="https://www.instagram.com/kimberlycorbettbooks/" rel="noopener">Instagram</a><a class="btn ghost" href="https://www.pinterest.com/kimberlycorbettbooks/" rel="noopener">Pinterest</a><a class="btn ghost" href="https://www.facebook.com/kimberlycorbettbooks" rel="noopener">Facebook</a><a class="btn ghost" href="https://www.bookbub.com/authors/kimberly-corbett" rel="noopener">Follow on BookBub</a></div>
+</div>
 </div></section>
 <footer><div class="wrap">© 2026 Kimberly Corbett · ELEVEN by Kimberly Corbett</div></footer>
 
